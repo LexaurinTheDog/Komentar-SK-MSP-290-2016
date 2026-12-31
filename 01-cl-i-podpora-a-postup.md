@@ -110,6 +110,19 @@ Podporný poukaz (tretí bod) je hybridným nástrojom: prijímateľ nedostáva 
 
 Príklad: Fyzická osoba – nepodnikateľ, ktorá zvažuje založenie živnosti, môže požiadať o vzdelávanie v oblasti podnikania (písm. b) druhý bod). O dotáciu na nákup strojov podľa písm. a) druhého bodu požiadať nemôže, pretože § 4 ods. 2 pripúšťa nepodnikateľa len ako žiadateľa o nepriamu podporu.
 
+
+<a name="jud-sk-479766d4011a29da9c2f"></a>
+
+**Judikatúra — § 3**
+
+[Krajský súd v Bratislave · 3Cob/142/2024 · 2025-07-23 · ECLI:SK:KSBA:2025:6123396666.1](judikatura/3b2851684a32667e3ff450e1.md)
+
+**Relevantné odôvodnenie**
+
+> Plnenie poskytované žalovanému je v súlade s ust. § 3 písm. a) zákona č. 290/2016 Z.z. o podpore malého a stredného podnikania dotáciou.
+
+**Význam pre ustanovenie** — Súd pri zisťovaní povahy zmluvného plnenia posúdil prostriedky poskytnuté žalovanému ako dotáciu podľa § 3 písm. a).
+
 ### § 4 — Žiadosť o poskytnutie podpory
 
 **Znenie predpisu:**
